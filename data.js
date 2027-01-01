@@ -1,19 +1,24 @@
-/* EDIT FILE INI UNTUK MEMPERBARUI BERITA, GALERI, DAN KONTAK */
+/* Konten website SD Negeri Dampit. Foto disimpan di folder assets. */
 const SITE_DATA = {
- whatsapp: "", // isi nomor WA, contoh 6281234567890
- email: "", // isi email resmi sekolah
- ppdbUrl: "", // isi tautan formulir online
+ whatsapp: "6287821114146", email: "sdn.dampit67@gmail.com", ppdbUrl: "",
  news: [
-  {date:"2026-12-01",category:"Kegiatan",title:"Dokumentasi kegiatan sekolah",excerpt:"Tambahkan ringkasan kegiatan terbaru SD Negeri Dampit.",image:"https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80"},
-  {date:"2026-11-15",category:"Informasi",title:"Informasi dan pengumuman sekolah",excerpt:"Tuliskan informasi penting bagi peserta didik dan orang tua/wali.",image:"https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80"},
-  {date:"2026-10-20",category:"Prestasi",title:"Apresiasi prestasi peserta didik",excerpt:"Ceritakan prestasi siswa berdasarkan informasi yang telah diverifikasi.",image:"https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=80"}
+  {date:"",category:"Pembelajaran",title:"Kegiatan Pembelajaran",excerpt:"Dokumentasi kegiatan pembelajaran peserta didik SD Negeri Dampit.",image:"assets/pembelajaran-1.jpeg"},
+  {date:"",category:"Keagamaan",title:"Kegiatan Keagamaan",excerpt:"Dokumentasi pembiasaan dan kegiatan keagamaan di sekolah.",image:"assets/kegiatan-keagamaan.jpeg"},
+  {date:"",category:"Pramuka",title:"Kegiatan Pramuka",excerpt:"Dokumentasi kegiatan kepramukaan peserta didik.",image:"assets/pramuka-1.jpeg"},
+  {date:"",category:"Prestasi",title:"Prestasi Peserta Didik",excerpt:"Dokumentasi kegiatan dan prestasi peserta didik.",image:"assets/prestasi-1.jpeg"}
  ],
  gallery: [
-  {category:"Pembelajaran",title:"Suasana pembelajaran",image:"https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=85"},
-  {category:"Upacara",title:"Kegiatan upacara",image:"https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1100&q=85"},
-  {category:"Keagamaan",title:"Kegiatan keagamaan",image:"https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1100&q=85"},
-  {category:"Pramuka",title:"Kegiatan Pramuka",image:"https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1100&q=85"},
-  {category:"Kokurikuler",title:"Kegiatan kokurikuler",image:"https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=1100&q=85"},
-  {category:"Prestasi",title:"Kegiatan dan prestasi siswa",image:"https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1100&q=85"}
+  {category:"Pembelajaran",title:"Pembelajaran di kelas",image:"assets/pembelajaran-1.jpeg"},
+  {category:"Pembelajaran",title:"Aktivitas pembelajaran",image:"assets/pembelajaran-2.jpeg"},
+  {category:"Keagamaan",title:"Kegiatan keagamaan",image:"assets/kegiatan-keagamaan.jpeg"},
+  {category:"Pramuka",title:"Pramuka bersama",image:"assets/pramuka-1.jpeg"},
+  {category:"Pramuka",title:"Kegiatan kepramukaan",image:"assets/pramuka-2.jpeg"},
+  {category:"Pramuka",title:"Aktivitas Pramuka",image:"assets/pramuka-3.jpeg"},
+  {category:"Kokurikuler",title:"Kegiatan kokurikuler",image:"assets/kokurikuler.jpeg"},
+  {category:"Prestasi",title:"Prestasi peserta didik",image:"assets/prestasi-1.jpeg"},
+  {category:"Upacara",title:"Upacara sekolah",image:"assets/upacara.jpeg"},
+  {category:"UKS",title:"Kegiatan UKS",image:"assets/uks.jpeg"},
+  {category:"PPDB",title:"Penerimaan murid baru",image:"assets/penerimaan-murid-baru.jpeg"},
+  {category:"Guru",title:"Guru SD Negeri Dampit",image:"assets/foto-guru.jpeg"}
  ]
 };

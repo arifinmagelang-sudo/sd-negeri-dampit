@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded",()=>{
  const ppdb=$("#ppdb-link");if(ppdb){if(SITE_DATA.ppdbUrl)ppdb.href=SITE_DATA.ppdbUrl;else{ppdb.classList.add("disabled");ppdb.addEventListener("click",e=>e.preventDefault())}}
  const up=$("#up");addEventListener("scroll",()=>up?.classList.toggle("show",scrollY>350));up?.addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
  const date=d=>new Intl.DateTimeFormat("id-ID",{day:"numeric",month:"long",year:"numeric"}).format(new Date(d+"T00:00:00"));
- const card=n=>`<article class="card"><img src="${n.image}" alt="${n.title}" loading="lazy"><div><small>${n.category} · ${date(n.date)}</small><h3>${n.title}</h3><p>${n.excerpt}</p></div></article>`;
+ const card=n=>`<article class="card"><img src="${n.image}" alt="${n.title}" loading="lazy"><div><small>${n.category}${n.date ? " · "+date(n.date) : ""}</small><h3>${n.title}</h3><p>${n.excerpt}</p></div></article>`;
  const home=$("#home-news"),all=$("#news-list"),search=$("#news-search");
  if(home)home.innerHTML=SITE_DATA.news.slice(0,3).map(card).join("");
  function drawNews(){if(all){let q=(search?.value||"").toLowerCase();let a=SITE_DATA.news.filter(n=>(n.title+n.excerpt+n.category).toLowerCase().includes(q));all.innerHTML=a.length?a.map(card).join(""):"<p>Berita tidak ditemukan.</p>"}}
